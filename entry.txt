@@ -1,0 +1,6 @@
+F FACE(verbatim,no paraphrase):'Mara Vale,34,heart face,wide-set hazel eyes,straight dark brows,straight nose,full lower lip,left-jaw mole,center-part black bob to jaw,light-olive skin,fine pores'.
+S STYLE+LIGHT(verbatim):'matte gouache,ink edges,cream/teal/rust #F2E6CF/#146B6B/#C65A2E,soft window key camera-left 45deg,cool teal fill,thin rust rim,low contrast,3200K'.
+TEMPLATE:F+S+[SCENE]+[POSE=3/4,eyes to lens]+[WARDROBE=teal wrap top,rust scarf]+[CAMERA=50mm waist-up];slots only. NEG:'new face/age/hair,smooth skin,extra fingers/person,text,watermark,new hue,harsh shadow'.
+LOCK:same model/version,seed 481516,refs front/3-4/profile(face .85,style .5),denoise .35. New character:swap F,keep S/slots.
+SCENES(SCENE only):1 F+S+rainy bookshop,umbrella. 2 F+S+train platform,ticket. 3 F+S+night market,lantern.
+QC pass/fail:mole left jaw? wide-set hazel eyes,bob/part exact? only 3 hues? key left+rust rim,3200K? 5 fingers,no text/extra face? Fail=reject,face-ref .9,denoise down,don't edit F/S.
